@@ -3,51 +3,59 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Haim · The marketing team you didn't have to hire</title>
-<meta name="description" content="Haim is a B2B GTM partner in London: qualified leads, content and brand assets from one team, so you can focus on the product.">
-<meta property="og:title" content="Haim · The marketing team you didn't have to hire">
-<meta property="og:description" content="Qualified leads, content and brand assets from one partner. You focus on the product.">
+<title>Haim · Know who to talk to this week, and what to say</title>
+<meta name="description" content="Haim console reads your website, finds the companies and conversations with a reason to buy from you now, and drafts the emails and replies. For B2B and B2C teams. Coming soon.">
+<meta property="og:title" content="Haim · Know who to talk to this week, and what to say">
+<meta property="og:description" content="Leads with a reason to buy now, conversations worth joining, and analytics that show what works. Haim console is coming soon.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.haiminternational.com/">
 <meta name="twitter:card" content="summary">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta name="theme-color" content="#0b5d63">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,400..600,0..100&amp;family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
 <style>
 body{margin:0;background:#ffffff;color:#14161a;font-family:Inter,system-ui,sans-serif}
 a{color:#0b5d63}a:hover{color:#08464a}
 .serif{font-family:"Libre Caslon Text",Georgia,serif;font-weight:400}
+.wordmark{font-family:Fraunces,Georgia,serif;font-weight:500;font-variation-settings:"SOFT" 100,"opsz" 72;letter-spacing:-.01em;line-height:1}
 .wrap{max-width:1200px;margin:0 auto;padding:0 32px}
 .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:24px}
 .hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:56px;align-items:center}
-.stage{position:relative;height:540px}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:6px;font-weight:600;font-size:15px;text-decoration:none}
+.card{background:#ffffff;border:1px solid #e3e6e8;border-radius:12px;padding:28px;display:flex;flex-direction:column;gap:12px}
+.tag{display:inline-block;align-self:flex-start;padding:3px 10px;border-radius:999px;font-size:12.5px;font-weight:600}
+.tag-teal{background:#e7f1f1;color:#0b5d63}.tag-sun{background:#fdf3dc;color:#8a5a00}.tag-coral{background:#fde9e4;color:#9a3412}
+.muted{color:#5b6168}
+h2.serif{margin:0;font-size:clamp(30px,3.2vw,42px);line-height:1.1}
 input,textarea{font:inherit;font-size:16px}
+.mock{position:relative;display:flex;flex-direction:column;gap:14px}
+.mock .row{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.float{animation:float 6s ease-in-out infinite}.f2{animation-delay:2s}.f3{animation-delay:4s}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@media (prefers-reduced-motion:reduce){.float{animation:none}}
 @media (max-width:900px){.hero{grid-template-columns:minmax(0,1fr)}}
-.cap{opacity:0;animation:cap 9s infinite}.c2{animation-delay:3s}.c3{animation-delay:6s}
-.prog{animation:prog 9s linear infinite}
-@keyframes cap{0%{opacity:0;transform:translateY(8px)}5%,30%{opacity:1;transform:none}36%,100%{opacity:0}}
-@keyframes prog{from{width:0}to{width:100%}}
-@media (prefers-reduced-motion:reduce){.cap,.prog{animation:none}.c1{opacity:1}.prog{width:35%}}
-@media (max-width:640px){.stage>div.vid{height:190px !important;position:relative !important;top:auto !important;left:auto !important}}
-@media (max-width:640px){.wrap{padding:0 18px}.stage{height:auto;display:flex;flex-direction:column;gap:16px}.stage>div{position:static !important;width:auto !important;transform:none !important}}
+@media (max-width:640px){.wrap{padding:0 18px}.nav-links a.hide-sm{display:none}.mock .card{margin-left:0 !important}}
+html{scroll-behavior:smooth}
 </style>
-<style>html{scroll-behavior:smooth}</style>
 </head>
 <body>
 <div style="width: 100%; background: #ffffff;">
 
 <header style="border-bottom: 1px solid #e3e6e8; background: #ffffff;">
 <div class="wrap" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding-top: 18px; padding-bottom: 18px;">
-<a href="#top" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #14161a;">
-<svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect width="30" height="30" rx="6" fill="#0b5d63"></rect><path d="M9 8v14M21 8v14M9 15h12" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"></path></svg>
-<span class="serif" style="font-size: 26px;">Haim</span>
+<a href="#top" aria-label="Haim, home" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #1d2b36;">
+<svg width="46" height="26" viewBox="4 20.5 56 31" aria-hidden="true"><g fill="none" stroke-width="6.5" stroke-linecap="round"><path d="M8 48a24 24 0 0 1 48 0" stroke="#F4B942"/><path d="M17 48a15 15 0 0 1 30 0" stroke="#F2836B"/><path d="M26 48a6 6 0 0 1 12 0" stroke="#0B5D63"/></g></svg>
+<span class="wordmark" style="font-size: 30px;">Haim</span>
 </a>
-<nav aria-label="Main" style="display: flex; flex-wrap: wrap; align-items: center; gap: 28px; font-size: 15px;">
-<a href="#services" style="color: #3d4248; text-decoration: none;">Services</a>
-<a href="#approach" style="color: #3d4248; text-decoration: none;">Approach</a>
-<a href="#pricing" style="color: #3d4248; text-decoration: none;">Pricing</a>
-<a href="#about" style="color: #3d4248; text-decoration: none;">About</a>
-<a href="#contact" class="btn" style="background: #0b5d63; color: #ffffff; min-height: 44px;">Book an intro call</a>
+<nav class="nav-links" aria-label="Main" style="display: flex; flex-wrap: wrap; align-items: center; gap: 28px; font-size: 15px;">
+<a class="hide-sm" href="#product" style="color: #3d4248; text-decoration: none;">Product</a>
+<a class="hide-sm" href="#how" style="color: #3d4248; text-decoration: none;">How it works</a>
+<a class="hide-sm" href="#pricing" style="color: #3d4248; text-decoration: none;">Pricing</a>
+<a class="hide-sm" href="#faq" style="color: #3d4248; text-decoration: none;">FAQ</a>
+<a href="#early-access" class="btn" style="background: #0b5d63; color: #ffffff; min-height: 44px;">Get early access</a>
 </nav>
 </div>
 </header>
@@ -55,310 +63,177 @@ input,textarea{font:inherit;font-size:16px}
 <section id="top" style="padding: 88px 0 96px;">
 <div class="wrap hero">
 <div style="display: flex; flex-direction: column; gap: 24px;">
-<h1 class="serif" style="margin: 0; font-size: clamp(36px, 4.4vw, 56px); line-height: 1.07; text-wrap: balance;">The marketing team you didn't have to hire.</h1>
-<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #3d4248; max-width: 34em;">Qualified leads, content and brand assets from one partner. You focus on the product.</p>
+<span class="tag tag-sun">Haim console · coming soon</span>
+<h1 class="serif" style="margin: 0; font-size: clamp(36px, 4.4vw, 56px); line-height: 1.07; text-wrap: balance;">Know who to talk to this week, and what to say.</h1>
+<p style="margin: 0; font-size: 19px; line-height: 1.6; color: #3d4248;">Drop your website. Haim console works out what you sell and who buys it, then finds the companies and conversations with a reason to buy from you now, and drafts the emails and replies. You approve and send.</p>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #5b6168;">Built for B2B and B2C teams without a marketing department.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 12px;">
-<a href="#contact" class="btn" style="background: #0b5d63; color: #ffffff;">Book an intro call</a>
-<a href="#services" class="btn" style="border: 1px solid #c9ced3; color: #14161a;">See what we do</a>
+<a href="#early-access" class="btn" style="background: #0b5d63; color: #ffffff;">Get early access</a>
+<a href="#how" class="btn" style="border: 1px solid #c9ced3; color: #14161a;">See how it works</a>
 </div>
 </div>
 
-<div class="stage" role="img" aria-label="Three examples of Haim's work: a weekly lead brief, a LinkedIn post draft and a short branded explainer video">
-<div style="position: absolute; left: 0; top: 0; width: 62%; padding: 20px; background: #ffffff; border: 1px solid #d9dde1; border-radius: 10px; box-shadow: 0 24px 50px -30px rgba(20,22,26,0.4); display: flex; flex-direction: column; gap: 12px;">
-<span style="font-size: 12px; font-weight: 600; color: #5b6168;">Pipeline · weekly signal brief</span>
-
-<div style="display: flex; flex-direction: column; gap: 3px; padding-top: 10px; border-top: 1px solid #e3e6e8;">
-<div style="display: flex; justify-content: space-between; gap: 8px;"><span style="font-weight: 600; font-size: 14px;">Northvale Components GmbH</span><span style="font-size: 11px; font-weight: 600; padding: 2px 8px; border-radius: 999px; background: #dcefee; color: #08464a;">Priority 1</span></div>
-<span style="font-size: 13px; color: #3d4248;">Hiring an SAP master data consultant</span>
+<div class="mock" aria-label="A preview of what Haim console shows">
+<div class="card float" style="box-shadow: 0 12px 32px rgba(20,22,26,.08);">
+<div class="row"><span class="tag tag-teal">Lead</span><span class="muted" style="font-size: 13px;">Why now</span></div>
+<div style="font-size: 17px; font-weight: 600;">A mid-sized manufacturer is hiring an ERP project lead</div>
+<div class="muted" style="font-size: 14px; line-height: 1.5;">Suggested contact: Head of IT · email verified · a drafted first email and two follow-ups, ready for you to edit and send.</div>
 </div>
-
-<div style="display: flex; flex-direction: column; gap: 3px; padding-top: 10px; border-top: 1px solid #e3e6e8;">
-<div style="display: flex; justify-content: space-between; gap: 8px;"><span style="font-weight: 600; font-size: 14px;">Brightwater Analytics Ltd</span><span style="font-size: 11px; font-weight: 600; padding: 2px 8px; border-radius: 999px; background: #dcefee; color: #08464a;">Priority 1</span></div>
-<span style="font-size: 13px; color: #3d4248;">Founder asked publicly for outbound help</span>
+<div class="card float f2" style="margin-left: 48px; box-shadow: 0 12px 32px rgba(20,22,26,.08);">
+<div class="row"><span class="tag tag-coral">Post to reply to</span><span class="muted" style="font-size: 13px;">LinkedIn · 2h ago</span></div>
+<div style="font-size: 17px; font-weight: 600;">&ldquo;Can anyone recommend someone who's done this before?&rdquo;</div>
+<div class="muted" style="font-size: 14px; line-height: 1.5;">A drafted reply that answers the question first, in your voice.</div>
 </div>
-
-<div style="display: flex; flex-direction: column; gap: 3px; padding-top: 10px; border-top: 1px solid #e3e6e8;">
-<div style="display: flex; justify-content: space-between; gap: 8px;"><span style="font-weight: 600; font-size: 14px;">Halden Foods B.V.</span><span style="font-size: 11px; font-weight: 600; padding: 2px 8px; border-radius: 999px; background: #dcefee; color: #08464a;">Priority 2</span></div>
-<span style="font-size: 13px; color: #3d4248;">New Data Quality Lead role after an ERP change</span>
-</div>
-
-</div>
-<div style="position: absolute; right: 0; top: 100px; width: 52%; padding: 20px; background: #ffffff; border: 1px solid #d9dde1; border-radius: 10px; box-shadow: 0 24px 50px -30px rgba(20,22,26,0.4); display: flex; flex-direction: column; gap: 10px;">
-<span style="font-size: 12px; font-weight: 600; color: #5b6168;">Content · founder post, draft 2</span>
-<p style="margin: 0; font-size: 14px; line-height: 1.55;">Most S/4HANA delays we see don't start in the system. They start in a spreadsheet of 40,000 material records nobody owns.</p>
-<p style="margin: 0; font-size: 14px; line-height: 1.55;">Three questions we ask before any migration plan is signed…</p>
-<span style="font-size: 12px; color: #0b5d63;">Built from your team's call notes · 2 sources checked</span>
-</div>
-<div class="vid" style="position: absolute; left: 6%; top: 345px; width: 54%; height: 190px; border-radius: 10px; background: #0b5d63; color: #ffffff; overflow: hidden; box-shadow: 0 24px 50px -24px rgba(11,93,99,0.6);">
-<span style="position: absolute; left: 16px; top: 14px; font-size: 11px; font-weight: 600; color: #bfe0e0;">Assets · 20-second explainer video</span>
-<span class="cap c1 serif" style="position: absolute; left: 16px; right: 16px; top: 52px; font-size: 22px; line-height: 1.15;">Most S/4HANA delays start in a spreadsheet.</span>
-<span class="cap c2 serif" style="position: absolute; left: 16px; right: 16px; top: 52px; font-size: 22px; line-height: 1.15;">40,000 material records. Nobody owns them.</span>
-<span class="cap c3 serif" style="position: absolute; left: 16px; right: 16px; top: 52px; font-size: 22px; line-height: 1.15;">Fix the data first. Then migrate.</span>
-<div style="position: absolute; left: 16px; right: 16px; bottom: 14px; display: flex; align-items: center; gap: 10px;">
-<svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true" style="flex: none;"><path d="M3 2l9 5-9 5z" fill="#ffffff"></path></svg>
-<div style="flex: 1; height: 3px; border-radius: 2px; background: rgba(255,255,255,0.25); overflow: hidden;"><div class="prog" style="height: 3px; width: 0; background: #ffffff;"></div></div>
-<span style="font-size: 11px; color: #bfe0e0;">0:20</span>
+<div class="card float f3" style="margin-left: 16px; box-shadow: 0 12px 32px rgba(20,22,26,.08);">
+<div class="row"><span class="tag tag-sun">Analytics</span><span class="muted" style="font-size: 13px;">Your last 90 days</span></div>
+<div style="font-size: 17px; font-weight: 600;">Posts with images reach 2× your usual audience</div>
+<div class="muted" style="font-size: 14px; line-height: 1.5;">What works for you, how many followers look like buyers, and where the gaps are.</div>
 </div>
 </div>
 </div>
-</div>
-<div class="wrap"><p style="margin: 24px 0 0; font-size: 13px; color: #5b6168;">Illustrations use fictional sample content.</p></div>
 </section>
 
-<section id="services" style="padding: 88px 0; background: #f4f7f7; border-top: 1px solid #e3e6e8; border-bottom: 1px solid #e3e6e8;">
+<section id="product" style="padding: 88px 0; background: #f4f7f7; border-top: 1px solid #e3e6e8; border-bottom: 1px solid #e3e6e8;">
 <div class="wrap" style="display: flex; flex-direction: column; gap: 40px;">
-<div style="display: flex; flex-direction: column; gap: 12px; max-width: 760px;">
-<h2 class="serif" style="margin: 0; font-size: clamp(30px, 3.2vw, 42px); line-height: 1.1;">Marketing is hard. You don't have to do it.</h2>
-<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #3d4248;">Your focus belongs on your product. Not on learning how marketing works, how to win clients, how to get in front of the right buyers, or even who to hire for it. With Haim, get the full GTM stack: strategy, leads, content, and brand assets.</p>
-</div>
-<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px;">
-<span style="font-size: 15px; font-weight: 600;">We work best with</span>
-<span style="padding: 8px 14px; border-radius: 999px; background: #ffffff; border: 1px solid #d9dde1; font-size: 15px;">Engineering and product teams</span>
-<span style="padding: 8px 14px; border-radius: 999px; background: #ffffff; border: 1px solid #d9dde1; font-size: 15px;">One-person businesses</span>
-<span style="padding: 8px 14px; border-radius: 999px; background: #ffffff; border: 1px solid #d9dde1; font-size: 15px;">Teams with a tiny marketing department</span>
-</div>
-<div style="display: flex; flex-direction: column; gap: 10px; padding: 28px; background: #ffffff; border: 1px solid #e3e6e8; border-radius: 10px;">
-<span style="font-size: 13px; font-weight: 600; color: #0b5d63;">Advisory</span>
-<h3 class="serif" style="margin: 0; font-size: 26px;">GTM strategy and planning</h3>
-<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #3d4248; max-width: 60em;">Who buys, why now, what you offer them first and through which channels. We set your ideal customer profile, positioning, entry offer and a 90-day plan, then review it with you every month against what is actually working.</p>
+<div style="display: flex; flex-direction: column; gap: 16px; max-width: 760px;">
+<h2 class="serif">Everything a small team needs to find buyers. Nothing you have to babysit.</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #3d4248;">Most go-to-market tools hand you a database and a sending machine. Haim console gives you a short list of people worth talking to, with the reason, the evidence and a first draft, every time you run it.</p>
 </div>
 <div class="cols">
-
-<div style="display: flex; flex-direction: column; gap: 14px; padding: 28px; background: #ffffff; border: 1px solid #e3e6e8; border-radius: 10px;">
-<span style="font-size: 13px; font-weight: 600; color: #0b5d63;">Pipeline</span>
-<h3 class="serif" style="margin: 0; font-size: 24px; line-height: 1.2;">Qualified lead generation</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #3d4248;">Companies showing a buying signal right now, the decision-maker at each, and a message that opens with their situation.</p>
-<ul style="margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 6px; font-size: 15px; line-height: 1.5; color: #3d4248;">
-<li>Hiring and public-request signals, ranked weekly</li><li>Verified contacts with sources recorded</li><li>Drafts you approve before anything is sent</li>
-</ul>
+<div class="card">
+<span class="tag tag-teal">Leads · B2B</span>
+<h3 class="serif" style="margin: 0; font-size: 24px; line-height: 1.2;">Companies with a reason to buy now</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #3d4248;">We watch job boards and company news in your markets: a company hiring for the roles that show it needs you, opening a site, changing leaders or raising money. Each lead comes with the right contact, a verified email, a short dossier and a drafted email.</p>
 </div>
-
-<div style="display: flex; flex-direction: column; gap: 14px; padding: 28px; background: #ffffff; border: 1px solid #e3e6e8; border-radius: 10px;">
-<span style="font-size: 13px; font-weight: 600; color: #0b5d63;">Content</span>
-<h3 class="serif" style="margin: 0; font-size: 24px; line-height: 1.2;">Content that sounds like you</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #3d4248;">Posts, articles and newsletters built from your team’s real expertise and the questions your buyers are asking this month.</p>
-<ul style="margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 6px; font-size: 15px; line-height: 1.5; color: #3d4248;">
-<li>Topics drawn from live market conversations</li><li>Written from your notes, calls and opinions</li><li>Edited by a person, every claim checked</li>
-</ul>
+<div class="card">
+<span class="tag tag-coral">Engage · B2B and B2C</span>
+<h3 class="serif" style="margin: 0; font-size: 24px; line-height: 1.2;">Conversations worth joining</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #3d4248;">Posts on LinkedIn, Reddit and forums where your buyers ask questions you can answer, with a drafted reply. Show up where the decision is being made, without scrolling all day.</p>
 </div>
-
-<div style="display: flex; flex-direction: column; gap: 14px; padding: 28px; background: #ffffff; border: 1px solid #e3e6e8; border-radius: 10px;">
-<span style="font-size: 13px; font-weight: 600; color: #0b5d63;">Assets</span>
-<h3 class="serif" style="margin: 0; font-size: 24px; line-height: 1.2;">Images and video for your brand</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #3d4248;">Carousels, post graphics, short videos and templates in your colours and type, so every touchpoint looks like one company.</p>
-<ul style="margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 6px; font-size: 15px; line-height: 1.5; color: #3d4248;">
-<li>A visual kit built once, reused everywhere</li><li>Carousels and graphics for each content piece</li><li>Short videos for launches and explainers</li>
-</ul>
+<div class="card">
+<span class="tag tag-sun">Analytics · B2B and B2C</span>
+<h3 class="serif" style="margin: 0; font-size: 24px; line-height: 1.2;">See what's working, and the gaps</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #3d4248;">Upload your X and LinkedIn exports. See which topics, formats and days work for you, compared with your own normal, how many of your followers look like buyers, and what to do next. Google Analytics and YouTube are next.</p>
 </div>
-
 </div>
 </div>
 </section>
 
 <section style="padding: 88px 0;">
-<div class="wrap" style="display: flex; flex-direction: column; gap: 36px;">
-<div style="display: flex; flex-direction: column; gap: 12px; max-width: 760px;">
-<h2 class="serif" style="margin: 0; font-size: clamp(30px, 3.2vw, 42px); line-height: 1.1;">AI helps us research. It doesn't write your voice.</h2>
-<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #3d4248;">Your buyers can spot generic AI content in a line. We use automation only where it helps. For content, we write it ourselves.</p>
-</div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px;">
-<div style="display: flex; flex-direction: column; gap: 0; border-top: 2px solid #14161a;">
-<h3 style="margin: 16px 0 8px; font-size: 18px; font-weight: 600;">What you won't get from us</h3>
-
-<div style="display: flex; gap: 12px; padding: 12px 0; border-bottom: 1px solid #e3e6e8; font-size: 15px; line-height: 1.5; color: #3d4248;">
-<svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" style="flex: none; margin-top: 2px;"><path d="M4 4l10 10M14 4L4 14" stroke="#8a9096" stroke-width="2" stroke-linecap="round"></path></svg>
-<span>Generic hooks, emoji walls and posts that could be from anyone</span>
-</div>
-
-<div style="display: flex; gap: 12px; padding: 12px 0; border-bottom: 1px solid #e3e6e8; font-size: 15px; line-height: 1.5; color: #3d4248;">
-<svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" style="flex: none; margin-top: 2px;"><path d="M4 4l10 10M14 4L4 14" stroke="#8a9096" stroke-width="2" stroke-linecap="round"></path></svg>
-<span>Unedited AI text published under your name</span>
-</div>
-
-<div style="display: flex; gap: 12px; padding: 12px 0; border-bottom: 1px solid #e3e6e8; font-size: 15px; line-height: 1.5; color: #3d4248;">
-<svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" style="flex: none; margin-top: 2px;"><path d="M4 4l10 10M14 4L4 14" stroke="#8a9096" stroke-width="2" stroke-linecap="round"></path></svg>
-<span>Stock AI imagery that looks like every other brand</span>
-</div>
-
-<div style="display: flex; gap: 12px; padding: 12px 0; border-bottom: 1px solid #e3e6e8; font-size: 15px; line-height: 1.5; color: #3d4248;">
-<svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" style="flex: none; margin-top: 2px;"><path d="M4 4l10 10M14 4L4 14" stroke="#8a9096" stroke-width="2" stroke-linecap="round"></path></svg>
-<span>Bulk lists and mass email blasts</span>
-</div>
-
-</div>
-<div style="display: flex; flex-direction: column; gap: 0; border-top: 2px solid #0b5d63;">
-<h3 style="margin: 16px 0 8px; font-size: 18px; font-weight: 600;">What you will</h3>
-
-<div style="display: flex; gap: 12px; padding: 12px 0; border-bottom: 1px solid #e3e6e8; font-size: 15px; line-height: 1.5; color: #14161a;">
-<svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" style="flex: none; margin-top: 2px;"><path d="M3.5 9.5l3.5 3.5 7.5-8" stroke="#0b5d63" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></svg>
-<span>Your point of view, in your words, sharpened by an editor</span>
-</div>
-
-<div style="display: flex; gap: 12px; padding: 12px 0; border-bottom: 1px solid #e3e6e8; font-size: 15px; line-height: 1.5; color: #14161a;">
-<svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" style="flex: none; margin-top: 2px;"><path d="M3.5 9.5l3.5 3.5 7.5-8" stroke="#0b5d63" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></svg>
-<span>Research behind every post: sources, data, real buyer questions</span>
-</div>
-
-<div style="display: flex; gap: 12px; padding: 12px 0; border-bottom: 1px solid #e3e6e8; font-size: 15px; line-height: 1.5; color: #14161a;">
-<svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" style="flex: none; margin-top: 2px;"><path d="M3.5 9.5l3.5 3.5 7.5-8" stroke="#0b5d63" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></svg>
-<span>Visuals designed for your brand, not prompted from a template</span>
-</div>
-
-<div style="display: flex; gap: 12px; padding: 12px 0; border-bottom: 1px solid #e3e6e8; font-size: 15px; line-height: 1.5; color: #14161a;">
-<svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" style="flex: none; margin-top: 2px;"><path d="M3.5 9.5l3.5 3.5 7.5-8" stroke="#0b5d63" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></svg>
-<span>A few well-chosen conversations a week with buyers who need you</span>
-</div>
-
-</div>
-</div>
-</div>
-</section>
-
-<section id="approach" style="padding: 88px 0; background: #f4f7f7; border-top: 1px solid #e3e6e8; border-bottom: 1px solid #e3e6e8;">
-<div class="wrap" style="display: flex; flex-direction: column; gap: 40px;">
-<h2 class="serif" style="margin: 0; font-size: clamp(30px, 3.2vw, 42px); line-height: 1.1;">How we work with you</h2>
-<div class="cols">
-
-<div style="display: flex; flex-direction: column; gap: 12px;">
-<span style="display: inline-flex; width: 36px; height: 36px; align-items: center; justify-content: center; border-radius: 50%; background: #0b5d63; color: #ffffff; font-weight: 600;">1</span>
-<h3 style="margin: 0; font-size: 19px; font-weight: 600;">Diagnose</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #3d4248;">We review your offer, buyers, pipeline, content and brand, and agree what success looks like in 90 days.</p>
-</div>
-
-<div style="display: flex; flex-direction: column; gap: 12px;">
-<span style="display: inline-flex; width: 36px; height: 36px; align-items: center; justify-content: center; border-radius: 50%; background: #0b5d63; color: #ffffff; font-weight: 600;">2</span>
-<h3 style="margin: 0; font-size: 19px; font-weight: 600;">Plan</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #3d4248;">Target market, positioning, entry offer, channels and a content plan, written down and signed off by you.</p>
-</div>
-
-<div style="display: flex; flex-direction: column; gap: 12px;">
-<span style="display: inline-flex; width: 36px; height: 36px; align-items: center; justify-content: center; border-radius: 50%; background: #0b5d63; color: #ffffff; font-weight: 600;">3</span>
-<h3 style="margin: 0; font-size: 19px; font-weight: 600;">Build and run</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #3d4248;">We set up the lead engine, content calendar and visual kit, then run them every week with you approving.</p>
-</div>
-
-<div style="display: flex; flex-direction: column; gap: 12px;">
-<span style="display: inline-flex; width: 36px; height: 36px; align-items: center; justify-content: center; border-radius: 50%; background: #0b5d63; color: #ffffff; font-weight: 600;">4</span>
-<h3 style="margin: 0; font-size: 19px; font-weight: 600;">Measure and adjust</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #3d4248;">Monthly review of replies, meetings and content performance. What works gets more; what doesn’t gets cut.</p>
-</div>
-
-</div>
-</div>
-</section>
-
-<section id="pricing" style="padding: 88px 0;">
-<div class="wrap" style="display: flex; flex-direction: column; gap: 40px;">
-<div style="display: flex; flex-direction: column; gap: 12px; max-width: 720px;">
-<h2 class="serif" style="margin: 0; font-size: clamp(30px, 3.2vw, 42px); line-height: 1.1;">Ways to work together</h2>
-<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #3d4248;">Start with a free review, try the full service for two weeks, then hand us the whole go-to-market each month.</p>
-</div>
-<div class="cols">
-
-<div style="display: flex; flex-direction: column; gap: 16px; padding: 32px; border-radius: 10px; border: 1px solid #d9dde1; background: #ffffff;">
-<div style="display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap;">
-<h3 style="margin: 0; font-size: 20px; font-weight: 600;">GTM review</h3>
-<span style="font-size: 12px; font-weight: 600; color: #0b5d63;">Start here</span>
-</div>
-<span class="serif" style="font-size: 36px; line-height: 1;">Free</span>
-<span style="font-size: 14px; color: #5b6168;">Within two working days</span>
-<ul style="margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 8px; font-size: 15px; line-height: 1.5; color: #3d4248;">
-<li>10 qualified leads with contacts</li><li>Posts worth replying to this week</li><li>A 30-minute call to talk it through</li>
-</ul>
-<a href="#contact" class="btn" style="margin-top: auto; background: #ffffff; color: #0b5d63; border: 1px solid #0b5d63;">Request a review</a>
-</div>
-
-<div style="display: flex; flex-direction: column; gap: 16px; padding: 32px; border-radius: 10px; border: 2px solid #0b5d63; background: #ffffff;">
-<div style="display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap;">
-<h3 style="margin: 0; font-size: 20px; font-weight: 600;">Two-week trial</h3>
-<span style="font-size: 12px; font-weight: 600; color: #0b5d63;">Try the full service</span>
-</div>
-<span class="serif" style="font-size: 36px; line-height: 1;">$500</span>
-<span style="font-size: 14px; color: #5b6168;">Two weeks of exactly what you get as a GTM partner. Fixed price, credited in full if you continue.</span>
-<ul style="margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 8px; font-size: 15px; line-height: 1.5; color: #3d4248;">
-<li>Your ICP and positioning, set up with you</li><li>20 qualified leads with contacts each week</li><li>50 to 100 posts to reply to each week</li><li>2 long-form and 3 to 5 short-form pieces each week</li><li>Review call and a 90-day plan at the end</li>
-</ul>
-<a href="#contact" class="btn" style="margin-top: auto; background: #0b5d63; color: #ffffff; border: 1px solid #0b5d63;">Start the trial</a>
-</div>
-
-<div style="display: flex; flex-direction: column; gap: 16px; padding: 32px; border-radius: 10px; border: 1px solid #d9dde1; background: #ffffff;">
-<div style="display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap;">
-<h3 style="margin: 0; font-size: 20px; font-weight: 600;">GTM partner</h3>
-<span style="font-size: 12px; font-weight: 600; color: #0b5d63;">Monthly</span>
-</div>
-<span class="serif" style="font-size: 36px; line-height: 1;">Let's talk</span>
-<span style="font-size: 14px; color: #5b6168;">Per month, after the trial</span>
-<ul style="margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 8px; font-size: 15px; line-height: 1.5; color: #3d4248;">
-<li>Everything in the trial, every week</li><li>Visual and brand assets for your content</li><li>Monthly strategy review and adjustments</li>
-</ul>
-<a href="#contact" class="btn" style="margin-top: auto; background: #ffffff; color: #0b5d63; border: 1px solid #0b5d63;">Talk to us</a>
-</div>
-
-</div>
-</div>
-</section>
-
-<section id="about" style="padding: 88px 0; background: #f4f7f7; border-top: 1px solid #e3e6e8;">
-<div class="wrap" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 56px;">
+<div class="wrap" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px; align-items: start;">
 <div style="display: flex; flex-direction: column; gap: 16px;">
-<h2 class="serif" style="margin: 0; font-size: clamp(30px, 3.2vw, 42px); line-height: 1.1;">Research and writing at the core</h2>
-<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #3d4248;">Haim is led by Priyansh Saxena. Before building GTM systems for B2B firms, he led research and content for fintech and crypto brands with global audiences. That is why every engagement starts with research and ends with work your buyers want to read.</p>
-<p style="margin: 0; font-size: 15px; color: #5b6168;">Priyansh Saxena, founder</p>
+<h2 class="serif">One console for B2B and B2C teams</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #3d4248;">When you drop your website, Haim works out whether you sell to companies, to consumers or both, and sets itself up to match. You can always change it.</p>
 </div>
-<div style="display: flex; flex-direction: column; gap: 0;">
-<h3 style="margin: 0 0 8px; font-size: 18px; font-weight: 600;">Common questions</h3>
-
-<div style="display: flex; flex-direction: column; gap: 6px; padding: 16px 0; border-top: 1px solid #d9dde1;">
-<span style="font-size: 16px; font-weight: 600;">Do you use AI?</span>
-<span style="font-size: 15px; line-height: 1.6; color: #3d4248;">Yes, for research and the repetitive work: finding signals, checking data, first outlines. Everything published or sent under your name is written or edited by a person and approved by you.</span>
+<div class="card">
+<h3 style="margin: 0; font-size: 18px; font-weight: 600;">If you sell to companies</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #3d4248;">Leads with a reason to buy now, the right person to contact and a first email, plus conversations your buyers are having in public.</p>
 </div>
-
-<div style="display: flex; flex-direction: column; gap: 6px; padding: 16px 0; border-top: 1px solid #d9dde1;">
-<span style="font-size: 16px; font-weight: 600;">Do you automate LinkedIn?</span>
-<span style="font-size: 15px; line-height: 1.6; color: #3d4248;">No. Connections and messages on LinkedIn stay with you. We prepare who to talk to and what to say.</span>
-</div>
-
-<div style="display: flex; flex-direction: column; gap: 6px; padding: 16px 0; border-top: 1px solid #d9dde1;">
-<span style="font-size: 16px; font-weight: 600;">Which markets do you cover?</span>
-<span style="font-size: 15px; line-height: 1.6; color: #3d4248;">B2B companies selling into the UK, Europe, the US, India and Singapore.</span>
-</div>
-
-<div style="display: flex; flex-direction: column; gap: 6px; padding: 16px 0; border-top: 1px solid #d9dde1;">
-<span style="font-size: 16px; font-weight: 600;">How do you handle data protection?</span>
-<span style="font-size: 15px; line-height: 1.6; color: #3d4248;">We keep only what outreach needs, record where every detail came from and delete on request, in line with UK GDPR and PECR.</span>
-</div>
-
+<div class="card">
+<h3 style="margin: 0; font-size: 18px; font-weight: 600;">If you sell to consumers</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #3d4248;">Conversations where people ask for what you make, and analytics that show which posts and topics bring your audience in.</p>
 </div>
 </div>
 </section>
 
-<section id="contact" style="padding: 88px 0;">
+<section id="how" style="padding: 88px 0; background: #f4f7f7; border-top: 1px solid #e3e6e8; border-bottom: 1px solid #e3e6e8;">
+<div class="wrap" style="display: flex; flex-direction: column; gap: 40px;">
+<h2 class="serif">How it works</h2>
+<div class="cols">
+<div style="display: flex; flex-direction: column; gap: 10px;"><span class="serif" style="font-size: 34px; color: #0b5d63;">1</span><h3 style="margin: 0; font-size: 19px; font-weight: 600;">Drop your website</h3><p style="margin: 0; font-size: 16px; line-height: 1.6; color: #3d4248;">We read it and work out what you sell, who buys it, who to contact and what your buyers talk about.</p></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><span class="serif" style="font-size: 34px; color: #0b5d63;">2</span><h3 style="margin: 0; font-size: 19px; font-weight: 600;">Check what we understood</h3><p style="margin: 0; font-size: 16px; line-height: 1.6; color: #3d4248;">Every part is shown with the page it came from. Change anything that's off, then approve.</p></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><span class="serif" style="font-size: 34px; color: #0b5d63;">3</span><h3 style="margin: 0; font-size: 19px; font-weight: 600;">Get a free preview</h3><p style="margin: 0; font-size: 16px; line-height: 1.6; color: #3d4248;">Your first leads and posts to reply to, before you pay anything.</p></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><span class="serif" style="font-size: 34px; color: #0b5d63;">4</span><h3 style="margin: 0; font-size: 19px; font-weight: 600;">Run it when you want</h3><p style="margin: 0; font-size: 16px; line-height: 1.6; color: #3d4248;">Choose what to find and how many credits a run may use. Nothing runs on its own, and nothing is charged for what isn't delivered.</p></div>
+</div>
+</div>
+</section>
+
+<section style="padding: 88px 0;">
+<div class="wrap" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px; align-items: start;">
+<div style="display: flex; flex-direction: column; gap: 16px;">
+<h2 class="serif">AI does the research. You stay in charge.</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #3d4248;">Haim drafts; you decide. Every email, reply and post goes out from you, when you choose.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 14px; font-size: 16px; line-height: 1.5; color: #3d4248;">
+<div style="display: flex; gap: 12px;"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" style="flex: none; margin-top: 3px;"><path d="M3.5 9.5l3.5 3.5 7.5-8" stroke="#0b5d63" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>Every lead comes with its reason and the evidence behind it.</span></div>
+<div style="display: flex; gap: 12px;"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" style="flex: none; margin-top: 3px;"><path d="M3.5 9.5l3.5 3.5 7.5-8" stroke="#0b5d63" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>You approve each contact before we look for their email.</span></div>
+<div style="display: flex; gap: 12px;"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" style="flex: none; margin-top: 3px;"><path d="M3.5 9.5l3.5 3.5 7.5-8" stroke="#0b5d63" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>No LinkedIn automation and no scraping: your accounts stay safe.</span></div>
+<div style="display: flex; gap: 12px;"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" style="flex: none; margin-top: 3px;"><path d="M3.5 9.5l3.5 3.5 7.5-8" stroke="#0b5d63" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>Analytics quote only your own numbers. If there isn't enough data yet, we say so.</span></div>
+<div style="display: flex; gap: 12px;"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" style="flex: none; margin-top: 3px;"><path d="M3.5 9.5l3.5 3.5 7.5-8" stroke="#0b5d63" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>Any market, any language: it reads your site and finds buyers where you sell.</span></div>
+</div>
+</div>
+</section>
+
+<section id="pricing" style="padding: 88px 0; background: #f4f7f7; border-top: 1px solid #e3e6e8; border-bottom: 1px solid #e3e6e8;">
+<div class="wrap" style="display: flex; flex-direction: column; gap: 32px;">
+<div style="display: flex; flex-direction: column; gap: 12px; max-width: 760px;">
+<h2 class="serif">Pay for what's delivered</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #3d4248;">Planned launch pricing. Credits never expire. A lead with a verified email, dossier and drafted email uses 0.7 credit; a post with a drafted reply uses 0.3. Setup from your website and the first preview are free.</p>
+</div>
+<div class="cols">
+<div class="card"><h3 style="margin: 0; font-size: 20px; font-weight: 600;">Starter</h3><div><span class="serif" style="font-size: 40px;">$30</span> <span class="muted">one-time</span></div><p style="margin: 0; font-size: 16px; color: #3d4248;">100 credits. Try it on one offer.</p></div>
+<div class="card" style="border-color: #0b5d63;"><span class="tag tag-teal">Most picked</span><h3 style="margin: 0; font-size: 20px; font-weight: 600;">Growth</h3><div><span class="serif" style="font-size: 40px;">$100</span> <span class="muted">a month</span></div><p style="margin: 0; font-size: 16px; color: #3d4248;">400 credits every month. Steady outreach and replies.</p></div>
+<div class="card"><h3 style="margin: 0; font-size: 20px; font-weight: 600;">Scale</h3><div><span class="serif" style="font-size: 40px;">$200</span> <span class="muted">a month</span></div><p style="margin: 0; font-size: 16px; color: #3d4248;">800 credits every month. Several offers, teams and agencies.</p></div>
+</div>
+<h3 class="serif" style="margin: 16px 0 0; font-size: 26px;">Want us to do it for you?</h3>
+<div class="cols">
+<div class="card"><div class="row" style="display: flex; justify-content: space-between; align-items: baseline;"><h3 style="margin: 0; font-size: 20px; font-weight: 600;">Managed</h3><span><span class="serif" style="font-size: 28px;">+$70</span> <span class="muted">a month</span></span></div><p style="margin: 0; font-size: 16px; line-height: 1.6; color: #3d4248;">A dedicated account manager runs one service for you: replying to posts on your behalf, or sending your emails and follow-ups.</p></div>
+<div class="card"><div class="row" style="display: flex; justify-content: space-between; align-items: baseline;"><h3 style="margin: 0; font-size: 20px; font-weight: 600;">Concierge</h3><span class="serif" style="font-size: 22px;">Let's talk</span></div><p style="margin: 0; font-size: 16px; line-height: 1.6; color: #3d4248;">Your account manager runs all of it: replies, emails, analytics, and booking meetings straight into your calendar.</p></div>
+</div>
+</div>
+</section>
+
+<section id="faq" style="padding: 88px 0;">
+<div class="wrap" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px; align-items: start;">
+<h2 class="serif">Common questions</h2>
+<div style="display: flex; flex-direction: column; gap: 22px; font-size: 16px; line-height: 1.6; color: #3d4248;">
+<div><h3 style="margin: 0 0 4px; font-size: 18px; font-weight: 600; color: #14161a;">When can I use it?</h3><p style="margin: 0;">Haim console is opening to early-access teams first. Join the list and we'll set you up as soon as there's a place, starting with a free preview for your website.</p></div>
+<div><h3 style="margin: 0 0 4px; font-size: 18px; font-weight: 600; color: #14161a;">Does it send emails or post for me?</h3><p style="margin: 0;">No. It finds, researches and drafts; you approve and send. If you'd rather not do it yourself, the Managed and Concierge add-ons give you a person who does.</p></div>
+<div><h3 style="margin: 0 0 4px; font-size: 18px; font-weight: 600; color: #14161a;">Which markets does it work in?</h3><p style="margin: 0;">Any. It reads your website, finds the countries and languages you sell in, and searches job boards and news there.</p></div>
+<div><h3 style="margin: 0 0 4px; font-size: 18px; font-weight: 600; color: #14161a;">I sell to consumers. Is it for me?</h3><p style="margin: 0;">Yes: you get conversations worth joining and analytics. Lead finding looks for companies, so it's for B2B.</p></div>
+<div><h3 style="margin: 0 0 4px; font-size: 18px; font-weight: 600; color: #14161a;">What about personal data?</h3><p style="margin: 0;">We keep only what a lead needs (a name, a role, a work email and where each came from) and delete it when you ask.</p></div>
+</div>
+</div>
+</section>
+
+<section id="early-access" style="padding: 88px 0; background: #f4f7f7; border-top: 1px solid #e3e6e8;">
 <div class="wrap" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 56px; align-items: start;">
 <div style="display: flex; flex-direction: column; gap: 16px;">
-<h2 class="serif" style="margin: 0; font-size: clamp(30px, 3.2vw, 42px); line-height: 1.1;">Start with a free GTM review</h2>
-<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #3d4248;">Share your website and what you're working on. Within two working days you get ten companies showing a buying signal for your offer, plus notes on your current content and brand. Then a 30-minute call to talk it through.</p>
+<h2 class="serif">Get early access</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #3d4248;">Tell us your website and what you need most. When your place opens, you'll get a free preview built from your site: your first leads and conversations, before you pay anything.</p>
 </div>
-<form action="https://formspree.io/f/mdegpegk" method="POST" style="display: flex; flex-direction: column; gap: 16px; padding: 32px; border: 1px solid #d9dde1; border-radius: 10px;">
+<form action="https://formspree.io/f/mdegpegk" method="POST" style="display: flex; flex-direction: column; gap: 16px; padding: 32px; border: 1px solid #d9dde1; border-radius: 10px; background: #ffffff;">
+<input type="hidden" name="_subject" value="Haim console: early access request">
 <label for="site" style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600;">Company website
-<input id="site" name="website" type="text" required placeholder="yourcompany.com" style="min-height: 48px; padding: 0 14px; border: 1px solid #c9ced3; border-radius: 6px;"></input></label>
+<input id="site" name="website" type="text" required placeholder="yourcompany.com" style="min-height: 48px; padding: 0 14px; border: 1px solid #c9ced3; border-radius: 6px;"></label>
 <fieldset style="margin: 0; padding: 0; border: 0; display: flex; flex-direction: column; gap: 8px;">
-<legend style="font-size: 14px; font-weight: 600; margin-bottom: 6px;">Where do you need help?</legend>
-<label for="n1" style="display: flex; align-items: center; gap: 10px; min-height: 32px; font-size: 15px;"><input id="n1" name="needs" value="Strategy and positioning" type="checkbox" style="width: 18px; height: 18px;"></input>Strategy and positioning</label>
-<label for="n2" style="display: flex; align-items: center; gap: 10px; min-height: 32px; font-size: 15px;"><input id="n2" name="needs" value="Qualified leads" type="checkbox" style="width: 18px; height: 18px;"></input>Qualified leads</label>
-<label for="n3" style="display: flex; align-items: center; gap: 10px; min-height: 32px; font-size: 15px;"><input id="n3" name="needs" value="Content marketing" type="checkbox" style="width: 18px; height: 18px;"></input>Content marketing</label>
-<label for="n4" style="display: flex; align-items: center; gap: 10px; min-height: 32px; font-size: 15px;"><input id="n4" name="needs" value="Brand images and video" type="checkbox" style="width: 18px; height: 18px;"></input>Brand images and video</label>
+<legend style="font-size: 14px; font-weight: 600; margin-bottom: 6px;">Who do you sell to?</legend>
+<label for="t1" style="display: flex; align-items: center; gap: 10px; min-height: 32px; font-size: 15px;"><input id="t1" name="sells_to" value="Companies (B2B)" type="radio" required style="width: 18px; height: 18px;">Companies (B2B)</label>
+<label for="t2" style="display: flex; align-items: center; gap: 10px; min-height: 32px; font-size: 15px;"><input id="t2" name="sells_to" value="Consumers (B2C)" type="radio" style="width: 18px; height: 18px;">Consumers (B2C)</label>
+<label for="t3" style="display: flex; align-items: center; gap: 10px; min-height: 32px; font-size: 15px;"><input id="t3" name="sells_to" value="Both" type="radio" style="width: 18px; height: 18px;">Both</label>
+</fieldset>
+<fieldset style="margin: 0; padding: 0; border: 0; display: flex; flex-direction: column; gap: 8px;">
+<legend style="font-size: 14px; font-weight: 600; margin-bottom: 6px;">What do you need most?</legend>
+<label for="n1" style="display: flex; align-items: center; gap: 10px; min-height: 32px; font-size: 15px;"><input id="n1" name="needs" value="Leads" type="checkbox" style="width: 18px; height: 18px;">Leads with a reason to buy now</label>
+<label for="n2" style="display: flex; align-items: center; gap: 10px; min-height: 32px; font-size: 15px;"><input id="n2" name="needs" value="Conversations to join" type="checkbox" style="width: 18px; height: 18px;">Conversations to join</label>
+<label for="n3" style="display: flex; align-items: center; gap: 10px; min-height: 32px; font-size: 15px;"><input id="n3" name="needs" value="Analytics" type="checkbox" style="width: 18px; height: 18px;">Analytics: what's working</label>
+<label for="n4" style="display: flex; align-items: center; gap: 10px; min-height: 32px; font-size: 15px;"><input id="n4" name="needs" value="Done for you" type="checkbox" style="width: 18px; height: 18px;">Someone to do it for me</label>
 </fieldset>
 <label for="mail" style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600;">Work email
-<input id="mail" name="email" type="email" required placeholder="you@yourcompany.com" style="min-height: 48px; padding: 0 14px; border: 1px solid #c9ced3; border-radius: 6px;"></input></label>
-<button type="submit" class="btn" style="border: 0; background: #0b5d63; color: #ffffff; cursor: pointer;">Request my free review</button>
+<input id="mail" name="email" type="email" required placeholder="you@yourcompany.com" style="min-height: 48px; padding: 0 14px; border: 1px solid #c9ced3; border-radius: 6px;"></label>
+<button type="submit" class="btn" style="border: 0; background: #0b5d63; color: #ffffff; cursor: pointer;">Request early access</button>
 </form>
 </div>
 </section>
 
 <footer style="padding: 40px 0; background: #14161a; color: #c9ced3;">
-<div class="wrap" style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; font-size: 14px;">
-<span><span class="serif" style="font-size: 20px; color: #ffffff;">Haim</span> · GTM advisory and execution · London</span>
-<a href="mailto:priyansh@haiminternational.co" style="color: #ffffff;">priyansh@haiminternational.co</a>
+<div class="wrap" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; font-size: 14px;">
+<span style="display: flex; align-items: center; gap: 10px;">
+<svg width="38" height="21" viewBox="4 20.5 56 31" aria-hidden="true"><g fill="none" stroke-width="6.5" stroke-linecap="round"><path d="M8 48a24 24 0 0 1 48 0" stroke="#F4B942"/><path d="M17 48a15 15 0 0 1 30 0" stroke="#F2836B"/><path d="M26 48a6 6 0 0 1 12 0" stroke="#4FB3AA"/></g></svg>
+<span class="wordmark" style="font-size: 22px; color: #ffffff;">Haim</span>
+<span>· Haim console, coming soon · London</span>
+</span>
+<a href="#early-access" style="color: #ffffff;">Get early access</a>
 </div>
 <div class="wrap" style="margin-top: 16px; padding-top: 16px; border-top: 1px solid #2c3036; font-size: 13px; color: #9aa0a6;">
 <span>© 2026 Haim International. Registered in England and Wales, company no. 15781727. Registered office: 124 City Road, London EC1V 2NX, United Kingdom.</span>
